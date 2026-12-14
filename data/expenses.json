@@ -1,0 +1,2173 @@
+{
+  "app": "pennypal",
+  "version": 1,
+  "exportedAt": "2026-12-14T00:00:00.000Z",
+  "settings": {
+    "name": "",
+    "currency": "USD",
+    "locale": "en-US",
+    "weekStartsOn": 1,
+    "monthlyIncome": 4200,
+    "monthlyBudget": 3000,
+    "categoryBudgets": {
+      "groceries": 650,
+      "dining": 260,
+      "entertainment": 150,
+      "shopping": 200
+    },
+    "categories": [
+      {
+        "id": "housing",
+        "name": "Housing",
+        "emoji": "🏠",
+        "color": "#6c5ce7",
+        "kind": "need"
+      },
+      {
+        "id": "groceries",
+        "name": "Groceries",
+        "emoji": "🛒",
+        "color": "#00b894",
+        "kind": "need"
+      },
+      {
+        "id": "utilities",
+        "name": "Utilities",
+        "emoji": "🔌",
+        "color": "#f9a825",
+        "kind": "need"
+      },
+      {
+        "id": "transport",
+        "name": "Transport",
+        "emoji": "🚌",
+        "color": "#0984e3",
+        "kind": "need"
+      },
+      {
+        "id": "health",
+        "name": "Health",
+        "emoji": "🩺",
+        "color": "#ff7675",
+        "kind": "need"
+      },
+      {
+        "id": "education",
+        "name": "Education",
+        "emoji": "📚",
+        "color": "#a29bfe",
+        "kind": "need"
+      },
+      {
+        "id": "dining",
+        "name": "Dining out",
+        "emoji": "🍜",
+        "color": "#e17055",
+        "kind": "want"
+      },
+      {
+        "id": "entertainment",
+        "name": "Entertainment",
+        "emoji": "🎮",
+        "color": "#fd79a8",
+        "kind": "want"
+      },
+      {
+        "id": "shopping",
+        "name": "Shopping",
+        "emoji": "🛍️",
+        "color": "#e84393",
+        "kind": "want"
+      },
+      {
+        "id": "subscriptions",
+        "name": "Subscriptions",
+        "emoji": "📺",
+        "color": "#00cec9",
+        "kind": "want"
+      },
+      {
+        "id": "travel",
+        "name": "Travel",
+        "emoji": "✈️",
+        "color": "#74b9ff",
+        "kind": "want"
+      },
+      {
+        "id": "personal",
+        "name": "Personal care",
+        "emoji": "💅",
+        "color": "#55efc4",
+        "kind": "want"
+      },
+      {
+        "id": "gifts",
+        "name": "Gifts & giving",
+        "emoji": "🎁",
+        "color": "#fab1a0",
+        "kind": "want"
+      },
+      {
+        "id": "other",
+        "name": "Other",
+        "emoji": "📦",
+        "color": "#b2bec3",
+        "kind": "want"
+      }
+    ],
+    "theme": "auto"
+  },
+  "expenses": [
+    {
+      "id": "smp-20260701-1",
+      "date": "2026-07-01",
+      "amount": 1450,
+      "category": "housing",
+      "note": "Rent"
+    },
+    {
+      "id": "smp-20260701-2",
+      "date": "2026-07-01",
+      "amount": 35.33,
+      "category": "groceries",
+      "note": "Farmers market"
+    },
+    {
+      "id": "smp-20260703-1",
+      "date": "2026-07-03",
+      "amount": 85,
+      "category": "transport",
+      "note": "Transit pass"
+    },
+    {
+      "id": "smp-20260703-2",
+      "date": "2026-07-03",
+      "amount": 4.91,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260704-1",
+      "date": "2026-07-04",
+      "amount": 35.17,
+      "category": "groceries",
+      "note": "Supermarket"
+    },
+    {
+      "id": "smp-20260704-2",
+      "date": "2026-07-04",
+      "amount": 13.32,
+      "category": "entertainment",
+      "note": "Live music"
+    },
+    {
+      "id": "smp-20260705-1",
+      "date": "2026-07-05",
+      "amount": 15.49,
+      "category": "subscriptions",
+      "note": "Netflix"
+    },
+    {
+      "id": "smp-20260705-2",
+      "date": "2026-07-05",
+      "amount": 11.99,
+      "category": "subscriptions",
+      "note": "Spotify"
+    },
+    {
+      "id": "smp-20260705-3",
+      "date": "2026-07-05",
+      "amount": 2.99,
+      "category": "subscriptions",
+      "note": "Cloud storage"
+    },
+    {
+      "id": "smp-20260705-4",
+      "date": "2026-07-05",
+      "amount": 39,
+      "category": "personal",
+      "note": "Gym membership"
+    },
+    {
+      "id": "smp-20260708-1",
+      "date": "2026-07-08",
+      "amount": 59.99,
+      "category": "utilities",
+      "note": "Internet"
+    },
+    {
+      "id": "smp-20260708-2",
+      "date": "2026-07-08",
+      "amount": 76.67,
+      "category": "groceries",
+      "note": "Grocery run"
+    },
+    {
+      "id": "smp-20260708-3",
+      "date": "2026-07-08",
+      "amount": 18.35,
+      "category": "dining",
+      "note": "Sushi"
+    },
+    {
+      "id": "smp-20260709-1",
+      "date": "2026-07-09",
+      "amount": 4.29,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260710-1",
+      "date": "2026-07-10",
+      "amount": 4.2,
+      "category": "groceries",
+      "note": "Corner store"
+    },
+    {
+      "id": "smp-20260710-2",
+      "date": "2026-07-10",
+      "amount": 3.96,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260711-1",
+      "date": "2026-07-11",
+      "amount": 38.36,
+      "category": "groceries",
+      "note": "Grocery run"
+    },
+    {
+      "id": "smp-20260712-1",
+      "date": "2026-07-12",
+      "amount": 79.43,
+      "category": "utilities",
+      "note": "Electricity"
+    },
+    {
+      "id": "smp-20260712-2",
+      "date": "2026-07-12",
+      "amount": 37.18,
+      "category": "dining",
+      "note": "Pizza night"
+    },
+    {
+      "id": "smp-20260713-1",
+      "date": "2026-07-13",
+      "amount": 4.7,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260715-1",
+      "date": "2026-07-15",
+      "amount": 51.16,
+      "category": "groceries",
+      "note": "Supermarket"
+    },
+    {
+      "id": "smp-20260715-2",
+      "date": "2026-07-15",
+      "amount": 57.33,
+      "category": "shopping",
+      "note": "Books"
+    },
+    {
+      "id": "smp-20260716-1",
+      "date": "2026-07-16",
+      "amount": 4.31,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260717-1",
+      "date": "2026-07-17",
+      "amount": 35,
+      "category": "utilities",
+      "note": "Phone plan"
+    },
+    {
+      "id": "smp-20260717-2",
+      "date": "2026-07-17",
+      "amount": 4.18,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260718-1",
+      "date": "2026-07-18",
+      "amount": 40.59,
+      "category": "groceries",
+      "note": "Farmers market"
+    },
+    {
+      "id": "smp-20260718-2",
+      "date": "2026-07-18",
+      "amount": 70.85,
+      "category": "shopping",
+      "note": "Online order"
+    },
+    {
+      "id": "smp-20260719-1",
+      "date": "2026-07-19",
+      "amount": 10.99,
+      "category": "subscriptions",
+      "note": "Disney+"
+    },
+    {
+      "id": "smp-20260719-2",
+      "date": "2026-07-19",
+      "amount": 26.29,
+      "category": "dining",
+      "note": "Burrito bowl"
+    },
+    {
+      "id": "smp-20260719-3",
+      "date": "2026-07-19",
+      "amount": 22.87,
+      "category": "entertainment",
+      "note": "Movie night"
+    },
+    {
+      "id": "smp-20260719-4",
+      "date": "2026-07-19",
+      "amount": 39.03,
+      "category": "shopping",
+      "note": "Books"
+    },
+    {
+      "id": "smp-20260721-1",
+      "date": "2026-07-21",
+      "amount": 4.45,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260722-1",
+      "date": "2026-07-22",
+      "amount": 45.39,
+      "category": "groceries",
+      "note": "Farmers market"
+    },
+    {
+      "id": "smp-20260723-1",
+      "date": "2026-07-23",
+      "amount": 3.93,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260724-1",
+      "date": "2026-07-24",
+      "amount": 4.28,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260724-2",
+      "date": "2026-07-24",
+      "amount": 23.58,
+      "category": "transport",
+      "note": "Rideshare"
+    },
+    {
+      "id": "smp-20260725-1",
+      "date": "2026-07-25",
+      "amount": 37.6,
+      "category": "groceries",
+      "note": "Supermarket"
+    },
+    {
+      "id": "smp-20260725-2",
+      "date": "2026-07-25",
+      "amount": 16.84,
+      "category": "dining",
+      "note": "Sushi"
+    },
+    {
+      "id": "smp-20260726-1",
+      "date": "2026-07-26",
+      "amount": 27.38,
+      "category": "dining",
+      "note": "Burrito bowl"
+    },
+    {
+      "id": "smp-20260726-2",
+      "date": "2026-07-26",
+      "amount": 17.3,
+      "category": "entertainment",
+      "note": "Museum entry"
+    },
+    {
+      "id": "smp-20260727-1",
+      "date": "2026-07-27",
+      "amount": 5.01,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260728-1",
+      "date": "2026-07-28",
+      "amount": 3.72,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260729-1",
+      "date": "2026-07-29",
+      "amount": 69.89,
+      "category": "groceries",
+      "note": "Grocery run"
+    },
+    {
+      "id": "smp-20260729-2",
+      "date": "2026-07-29",
+      "amount": 4.82,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260729-3",
+      "date": "2026-07-29",
+      "amount": 28.77,
+      "category": "dining",
+      "note": "Weekend brunch"
+    },
+    {
+      "id": "smp-20260731-1",
+      "date": "2026-07-31",
+      "amount": 5.2,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260801-1",
+      "date": "2026-08-01",
+      "amount": 1450,
+      "category": "housing",
+      "note": "Rent"
+    },
+    {
+      "id": "smp-20260801-2",
+      "date": "2026-08-01",
+      "amount": 86.53,
+      "category": "groceries",
+      "note": "Farmers market"
+    },
+    {
+      "id": "smp-20260801-3",
+      "date": "2026-08-01",
+      "amount": 28.49,
+      "category": "entertainment",
+      "note": "Live music"
+    },
+    {
+      "id": "smp-20260801-4",
+      "date": "2026-08-01",
+      "amount": 8.49,
+      "category": "transport",
+      "note": "Rideshare"
+    },
+    {
+      "id": "smp-20260803-1",
+      "date": "2026-08-03",
+      "amount": 85,
+      "category": "transport",
+      "note": "Transit pass"
+    },
+    {
+      "id": "smp-20260803-2",
+      "date": "2026-08-03",
+      "amount": 4.67,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260804-1",
+      "date": "2026-08-04",
+      "amount": 4.7,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260805-1",
+      "date": "2026-08-05",
+      "amount": 15.49,
+      "category": "subscriptions",
+      "note": "Netflix"
+    },
+    {
+      "id": "smp-20260805-2",
+      "date": "2026-08-05",
+      "amount": 11.99,
+      "category": "subscriptions",
+      "note": "Spotify"
+    },
+    {
+      "id": "smp-20260805-3",
+      "date": "2026-08-05",
+      "amount": 2.99,
+      "category": "subscriptions",
+      "note": "Cloud storage"
+    },
+    {
+      "id": "smp-20260805-4",
+      "date": "2026-08-05",
+      "amount": 39,
+      "category": "personal",
+      "note": "Gym membership"
+    },
+    {
+      "id": "smp-20260805-5",
+      "date": "2026-08-05",
+      "amount": 83.48,
+      "category": "groceries",
+      "note": "Supermarket"
+    },
+    {
+      "id": "smp-20260805-6",
+      "date": "2026-08-05",
+      "amount": 4.24,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260806-1",
+      "date": "2026-08-06",
+      "amount": 5.15,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260807-1",
+      "date": "2026-08-07",
+      "amount": 6.44,
+      "category": "groceries",
+      "note": "Corner store"
+    },
+    {
+      "id": "smp-20260807-2",
+      "date": "2026-08-07",
+      "amount": 3.88,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260807-3",
+      "date": "2026-08-07",
+      "amount": 36.47,
+      "category": "shopping",
+      "note": "Online order"
+    },
+    {
+      "id": "smp-20260808-1",
+      "date": "2026-08-08",
+      "amount": 59.99,
+      "category": "utilities",
+      "note": "Internet"
+    },
+    {
+      "id": "smp-20260808-2",
+      "date": "2026-08-08",
+      "amount": 64.53,
+      "category": "groceries",
+      "note": "Grocery run"
+    },
+    {
+      "id": "smp-20260808-3",
+      "date": "2026-08-08",
+      "amount": 33.87,
+      "category": "entertainment",
+      "note": "Live music"
+    },
+    {
+      "id": "smp-20260808-4",
+      "date": "2026-08-08",
+      "amount": 22.25,
+      "category": "transport",
+      "note": "Rideshare"
+    },
+    {
+      "id": "smp-20260810-1",
+      "date": "2026-08-10",
+      "amount": 51.91,
+      "category": "shopping",
+      "note": "Online order"
+    },
+    {
+      "id": "smp-20260810-2",
+      "date": "2026-08-10",
+      "amount": 36.76,
+      "category": "health",
+      "note": "Pharmacy"
+    },
+    {
+      "id": "smp-20260811-1",
+      "date": "2026-08-11",
+      "amount": 3.89,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260811-2",
+      "date": "2026-08-11",
+      "amount": 34.39,
+      "category": "dining",
+      "note": "Thai takeout"
+    },
+    {
+      "id": "smp-20260812-1",
+      "date": "2026-08-12",
+      "amount": 63.75,
+      "category": "utilities",
+      "note": "Electricity"
+    },
+    {
+      "id": "smp-20260812-2",
+      "date": "2026-08-12",
+      "amount": 73.51,
+      "category": "groceries",
+      "note": "Supermarket"
+    },
+    {
+      "id": "smp-20260812-3",
+      "date": "2026-08-12",
+      "amount": 3.77,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260812-4",
+      "date": "2026-08-12",
+      "amount": 71.85,
+      "category": "shopping",
+      "note": "Online order"
+    },
+    {
+      "id": "smp-20260813-1",
+      "date": "2026-08-13",
+      "amount": 11.81,
+      "category": "groceries",
+      "note": "Corner store"
+    },
+    {
+      "id": "smp-20260813-2",
+      "date": "2026-08-13",
+      "amount": 5.09,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260814-1",
+      "date": "2026-08-14",
+      "amount": 5.04,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260815-1",
+      "date": "2026-08-15",
+      "amount": 66.45,
+      "category": "groceries",
+      "note": "Farmers market"
+    },
+    {
+      "id": "smp-20260815-2",
+      "date": "2026-08-15",
+      "amount": 14.76,
+      "category": "entertainment",
+      "note": "Board game cafe"
+    },
+    {
+      "id": "smp-20260816-1",
+      "date": "2026-08-16",
+      "amount": 26.88,
+      "category": "dining",
+      "note": "Pizza night"
+    },
+    {
+      "id": "smp-20260817-1",
+      "date": "2026-08-17",
+      "amount": 35,
+      "category": "utilities",
+      "note": "Phone plan"
+    },
+    {
+      "id": "smp-20260817-2",
+      "date": "2026-08-17",
+      "amount": 23.34,
+      "category": "health",
+      "note": "Pharmacy"
+    },
+    {
+      "id": "smp-20260819-1",
+      "date": "2026-08-19",
+      "amount": 10.99,
+      "category": "subscriptions",
+      "note": "Disney+"
+    },
+    {
+      "id": "smp-20260819-2",
+      "date": "2026-08-19",
+      "amount": 35.14,
+      "category": "groceries",
+      "note": "Farmers market"
+    },
+    {
+      "id": "smp-20260819-3",
+      "date": "2026-08-19",
+      "amount": 5.3,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260821-1",
+      "date": "2026-08-21",
+      "amount": 5.2,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260822-1",
+      "date": "2026-08-22",
+      "amount": 58.98,
+      "category": "groceries",
+      "note": "Supermarket"
+    },
+    {
+      "id": "smp-20260822-2",
+      "date": "2026-08-22",
+      "amount": 35.15,
+      "category": "dining",
+      "note": "Sushi"
+    },
+    {
+      "id": "smp-20260823-1",
+      "date": "2026-08-23",
+      "amount": 36.78,
+      "category": "entertainment",
+      "note": "Board game cafe"
+    },
+    {
+      "id": "smp-20260824-1",
+      "date": "2026-08-24",
+      "amount": 3.7,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260825-1",
+      "date": "2026-08-25",
+      "amount": 3.98,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260825-2",
+      "date": "2026-08-25",
+      "amount": 25.91,
+      "category": "transport",
+      "note": "Rideshare"
+    },
+    {
+      "id": "smp-20260826-1",
+      "date": "2026-08-26",
+      "amount": 69.29,
+      "category": "groceries",
+      "note": "Farmers market"
+    },
+    {
+      "id": "smp-20260826-2",
+      "date": "2026-08-26",
+      "amount": 4.81,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260827-1",
+      "date": "2026-08-27",
+      "amount": 4.55,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260828-1",
+      "date": "2026-08-28",
+      "amount": 4.38,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260829-1",
+      "date": "2026-08-29",
+      "amount": 46.1,
+      "category": "groceries",
+      "note": "Farmers market"
+    },
+    {
+      "id": "smp-20260830-1",
+      "date": "2026-08-30",
+      "amount": 32.56,
+      "category": "entertainment",
+      "note": "Live music"
+    },
+    {
+      "id": "smp-20260831-1",
+      "date": "2026-08-31",
+      "amount": 40.14,
+      "category": "dining",
+      "note": "Pizza night"
+    },
+    {
+      "id": "smp-20260901-1",
+      "date": "2026-09-01",
+      "amount": 1450,
+      "category": "housing",
+      "note": "Rent"
+    },
+    {
+      "id": "smp-20260901-2",
+      "date": "2026-09-01",
+      "amount": 5.21,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260902-1",
+      "date": "2026-09-02",
+      "amount": 32.09,
+      "category": "groceries",
+      "note": "Grocery run"
+    },
+    {
+      "id": "smp-20260902-2",
+      "date": "2026-09-02",
+      "amount": 4.04,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260902-3",
+      "date": "2026-09-02",
+      "amount": 31.1,
+      "category": "dining",
+      "note": "Burrito bowl"
+    },
+    {
+      "id": "smp-20260902-4",
+      "date": "2026-09-02",
+      "amount": 42.04,
+      "category": "shopping",
+      "note": "Online order"
+    },
+    {
+      "id": "smp-20260903-1",
+      "date": "2026-09-03",
+      "amount": 85,
+      "category": "transport",
+      "note": "Transit pass"
+    },
+    {
+      "id": "smp-20260903-2",
+      "date": "2026-09-03",
+      "amount": 4.86,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260904-1",
+      "date": "2026-09-04",
+      "amount": 4.83,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260905-1",
+      "date": "2026-09-05",
+      "amount": 15.49,
+      "category": "subscriptions",
+      "note": "Netflix"
+    },
+    {
+      "id": "smp-20260905-2",
+      "date": "2026-09-05",
+      "amount": 11.99,
+      "category": "subscriptions",
+      "note": "Spotify"
+    },
+    {
+      "id": "smp-20260905-3",
+      "date": "2026-09-05",
+      "amount": 2.99,
+      "category": "subscriptions",
+      "note": "Cloud storage"
+    },
+    {
+      "id": "smp-20260905-4",
+      "date": "2026-09-05",
+      "amount": 39,
+      "category": "personal",
+      "note": "Gym membership"
+    },
+    {
+      "id": "smp-20260905-5",
+      "date": "2026-09-05",
+      "amount": 33.03,
+      "category": "groceries",
+      "note": "Supermarket"
+    },
+    {
+      "id": "smp-20260905-6",
+      "date": "2026-09-05",
+      "amount": 36.99,
+      "category": "entertainment",
+      "note": "Board game cafe"
+    },
+    {
+      "id": "smp-20260906-1",
+      "date": "2026-09-06",
+      "amount": 34.39,
+      "category": "dining",
+      "note": "Pizza night"
+    },
+    {
+      "id": "smp-20260906-2",
+      "date": "2026-09-06",
+      "amount": 25.53,
+      "category": "entertainment",
+      "note": "Movie night"
+    },
+    {
+      "id": "smp-20260907-1",
+      "date": "2026-09-07",
+      "amount": 4.81,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260907-2",
+      "date": "2026-09-07",
+      "amount": 40.18,
+      "category": "dining",
+      "note": "Thai takeout"
+    },
+    {
+      "id": "smp-20260908-1",
+      "date": "2026-09-08",
+      "amount": 59.99,
+      "category": "utilities",
+      "note": "Internet"
+    },
+    {
+      "id": "smp-20260908-2",
+      "date": "2026-09-08",
+      "amount": 4.54,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260909-1",
+      "date": "2026-09-09",
+      "amount": 75.81,
+      "category": "groceries",
+      "note": "Supermarket"
+    },
+    {
+      "id": "smp-20260909-2",
+      "date": "2026-09-09",
+      "amount": 4.78,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260909-3",
+      "date": "2026-09-09",
+      "amount": 50.1,
+      "category": "shopping",
+      "note": "Online order"
+    },
+    {
+      "id": "smp-20260910-1",
+      "date": "2026-09-10",
+      "amount": 4.47,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260911-1",
+      "date": "2026-09-11",
+      "amount": 11.04,
+      "category": "groceries",
+      "note": "Corner store"
+    },
+    {
+      "id": "smp-20260911-2",
+      "date": "2026-09-11",
+      "amount": 5.06,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260911-3",
+      "date": "2026-09-11",
+      "amount": 24.15,
+      "category": "transport",
+      "note": "Rideshare"
+    },
+    {
+      "id": "smp-20260912-1",
+      "date": "2026-09-12",
+      "amount": 61.36,
+      "category": "utilities",
+      "note": "Electricity"
+    },
+    {
+      "id": "smp-20260912-2",
+      "date": "2026-09-12",
+      "amount": 61.03,
+      "category": "groceries",
+      "note": "Supermarket"
+    },
+    {
+      "id": "smp-20260912-3",
+      "date": "2026-09-12",
+      "amount": 15.55,
+      "category": "entertainment",
+      "note": "Museum entry"
+    },
+    {
+      "id": "smp-20260913-1",
+      "date": "2026-09-13",
+      "amount": 23.69,
+      "category": "entertainment",
+      "note": "Live music"
+    },
+    {
+      "id": "smp-20260914-1",
+      "date": "2026-09-14",
+      "amount": 4.4,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260915-1",
+      "date": "2026-09-15",
+      "amount": 5.15,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260915-2",
+      "date": "2026-09-15",
+      "amount": 9.75,
+      "category": "transport",
+      "note": "Rideshare"
+    },
+    {
+      "id": "smp-20260916-1",
+      "date": "2026-09-16",
+      "amount": 82.28,
+      "category": "groceries",
+      "note": "Grocery run"
+    },
+    {
+      "id": "smp-20260916-2",
+      "date": "2026-09-16",
+      "amount": 48,
+      "category": "shopping",
+      "note": "Gadget"
+    },
+    {
+      "id": "smp-20260916-3",
+      "date": "2026-09-16",
+      "amount": 17.7,
+      "category": "transport",
+      "note": "Rideshare"
+    },
+    {
+      "id": "smp-20260916-4",
+      "date": "2026-09-16",
+      "amount": 49,
+      "category": "education",
+      "note": "Online course"
+    },
+    {
+      "id": "smp-20260917-1",
+      "date": "2026-09-17",
+      "amount": 35,
+      "category": "utilities",
+      "note": "Phone plan"
+    },
+    {
+      "id": "smp-20260917-2",
+      "date": "2026-09-17",
+      "amount": 38.32,
+      "category": "dining",
+      "note": "Pizza night"
+    },
+    {
+      "id": "smp-20260918-1",
+      "date": "2026-09-18",
+      "amount": 4.16,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260919-1",
+      "date": "2026-09-19",
+      "amount": 10.99,
+      "category": "subscriptions",
+      "note": "Disney+"
+    },
+    {
+      "id": "smp-20260919-2",
+      "date": "2026-09-19",
+      "amount": 84.47,
+      "category": "groceries",
+      "note": "Supermarket"
+    },
+    {
+      "id": "smp-20260919-3",
+      "date": "2026-09-19",
+      "amount": 12.69,
+      "category": "entertainment",
+      "note": "Museum entry"
+    },
+    {
+      "id": "smp-20260921-1",
+      "date": "2026-09-21",
+      "amount": 4.81,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260921-2",
+      "date": "2026-09-21",
+      "amount": 13.82,
+      "category": "transport",
+      "note": "Rideshare"
+    },
+    {
+      "id": "smp-20260922-1",
+      "date": "2026-09-22",
+      "amount": 5.09,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260922-2",
+      "date": "2026-09-22",
+      "amount": 24.53,
+      "category": "dining",
+      "note": "Lunch with friends"
+    },
+    {
+      "id": "smp-20260922-3",
+      "date": "2026-09-22",
+      "amount": 8.98,
+      "category": "transport",
+      "note": "Rideshare"
+    },
+    {
+      "id": "smp-20260923-1",
+      "date": "2026-09-23",
+      "amount": 53.06,
+      "category": "groceries",
+      "note": "Grocery run"
+    },
+    {
+      "id": "smp-20260923-2",
+      "date": "2026-09-23",
+      "amount": 4.03,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260923-3",
+      "date": "2026-09-23",
+      "amount": 40.96,
+      "category": "dining",
+      "note": "Burger place"
+    },
+    {
+      "id": "smp-20260924-1",
+      "date": "2026-09-24",
+      "amount": 3.68,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20260925-1",
+      "date": "2026-09-25",
+      "amount": 25.82,
+      "category": "shopping",
+      "note": "Clothes"
+    },
+    {
+      "id": "smp-20260926-1",
+      "date": "2026-09-26",
+      "amount": 82.35,
+      "category": "groceries",
+      "note": "Supermarket"
+    },
+    {
+      "id": "smp-20260926-2",
+      "date": "2026-09-26",
+      "amount": 24.89,
+      "category": "dining",
+      "note": "Burrito bowl"
+    },
+    {
+      "id": "smp-20260927-1",
+      "date": "2026-09-27",
+      "amount": 54.09,
+      "category": "shopping",
+      "note": "Books"
+    },
+    {
+      "id": "smp-20260928-1",
+      "date": "2026-09-28",
+      "amount": 21.03,
+      "category": "dining",
+      "note": "Sushi"
+    },
+    {
+      "id": "smp-20260929-1",
+      "date": "2026-09-29",
+      "amount": 5.75,
+      "category": "groceries",
+      "note": "Corner store"
+    },
+    {
+      "id": "smp-20260930-1",
+      "date": "2026-09-30",
+      "amount": 47.38,
+      "category": "groceries",
+      "note": "Farmers market"
+    },
+    {
+      "id": "smp-20261001-1",
+      "date": "2026-10-01",
+      "amount": 1450,
+      "category": "housing",
+      "note": "Rent"
+    },
+    {
+      "id": "smp-20261001-2",
+      "date": "2026-10-01",
+      "amount": 3.85,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20261001-3",
+      "date": "2026-10-01",
+      "amount": 30.46,
+      "category": "dining",
+      "note": "Sushi"
+    },
+    {
+      "id": "smp-20261002-1",
+      "date": "2026-10-02",
+      "amount": 21.6,
+      "category": "transport",
+      "note": "Rideshare"
+    },
+    {
+      "id": "smp-20261003-1",
+      "date": "2026-10-03",
+      "amount": 85,
+      "category": "transport",
+      "note": "Transit pass"
+    },
+    {
+      "id": "smp-20261003-2",
+      "date": "2026-10-03",
+      "amount": 61.83,
+      "category": "groceries",
+      "note": "Supermarket"
+    },
+    {
+      "id": "smp-20261003-3",
+      "date": "2026-10-03",
+      "amount": 32.1,
+      "category": "dining",
+      "note": "Burrito bowl"
+    },
+    {
+      "id": "smp-20261003-4",
+      "date": "2026-10-03",
+      "amount": 32.33,
+      "category": "entertainment",
+      "note": "Live music"
+    },
+    {
+      "id": "smp-20261004-1",
+      "date": "2026-10-04",
+      "amount": 23.36,
+      "category": "dining",
+      "note": "Weekend brunch"
+    },
+    {
+      "id": "smp-20261005-1",
+      "date": "2026-10-05",
+      "amount": 15.49,
+      "category": "subscriptions",
+      "note": "Netflix"
+    },
+    {
+      "id": "smp-20261005-2",
+      "date": "2026-10-05",
+      "amount": 11.99,
+      "category": "subscriptions",
+      "note": "Spotify"
+    },
+    {
+      "id": "smp-20261005-3",
+      "date": "2026-10-05",
+      "amount": 2.99,
+      "category": "subscriptions",
+      "note": "Cloud storage"
+    },
+    {
+      "id": "smp-20261005-4",
+      "date": "2026-10-05",
+      "amount": 39,
+      "category": "personal",
+      "note": "Gym membership"
+    },
+    {
+      "id": "smp-20261005-5",
+      "date": "2026-10-05",
+      "amount": 5.07,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20261007-1",
+      "date": "2026-10-07",
+      "amount": 62.71,
+      "category": "groceries",
+      "note": "Supermarket"
+    },
+    {
+      "id": "smp-20261008-1",
+      "date": "2026-10-08",
+      "amount": 59.99,
+      "category": "utilities",
+      "note": "Internet"
+    },
+    {
+      "id": "smp-20261008-2",
+      "date": "2026-10-08",
+      "amount": 4.08,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20261009-1",
+      "date": "2026-10-09",
+      "amount": 3.72,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20261009-2",
+      "date": "2026-10-09",
+      "amount": 30.57,
+      "category": "shopping",
+      "note": "Home goods"
+    },
+    {
+      "id": "smp-20261009-3",
+      "date": "2026-10-09",
+      "amount": 10.5,
+      "category": "transport",
+      "note": "Rideshare"
+    },
+    {
+      "id": "smp-20261010-1",
+      "date": "2026-10-10",
+      "amount": 45.72,
+      "category": "groceries",
+      "note": "Grocery run"
+    },
+    {
+      "id": "smp-20261011-1",
+      "date": "2026-10-11",
+      "amount": 20.95,
+      "category": "entertainment",
+      "note": "Movie night"
+    },
+    {
+      "id": "smp-20261011-2",
+      "date": "2026-10-11",
+      "amount": 12.42,
+      "category": "health",
+      "note": "Pharmacy"
+    },
+    {
+      "id": "smp-20261011-3",
+      "date": "2026-10-11",
+      "amount": 240,
+      "category": "travel",
+      "note": "Weekend hotel"
+    },
+    {
+      "id": "smp-20261012-1",
+      "date": "2026-10-12",
+      "amount": 73.45,
+      "category": "utilities",
+      "note": "Electricity"
+    },
+    {
+      "id": "smp-20261012-2",
+      "date": "2026-10-12",
+      "amount": 4.59,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20261012-3",
+      "date": "2026-10-12",
+      "amount": 96,
+      "category": "travel",
+      "note": "Train tickets"
+    },
+    {
+      "id": "smp-20261013-1",
+      "date": "2026-10-13",
+      "amount": 4.34,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20261014-1",
+      "date": "2026-10-14",
+      "amount": 84.4,
+      "category": "groceries",
+      "note": "Farmers market"
+    },
+    {
+      "id": "smp-20261016-1",
+      "date": "2026-10-16",
+      "amount": 4.5,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20261017-1",
+      "date": "2026-10-17",
+      "amount": 35,
+      "category": "utilities",
+      "note": "Phone plan"
+    },
+    {
+      "id": "smp-20261017-2",
+      "date": "2026-10-17",
+      "amount": 40.24,
+      "category": "groceries",
+      "note": "Supermarket"
+    },
+    {
+      "id": "smp-20261017-3",
+      "date": "2026-10-17",
+      "amount": 20.72,
+      "category": "entertainment",
+      "note": "Museum entry"
+    },
+    {
+      "id": "smp-20261017-4",
+      "date": "2026-10-17",
+      "amount": 10.05,
+      "category": "health",
+      "note": "Pharmacy"
+    },
+    {
+      "id": "smp-20261019-1",
+      "date": "2026-10-19",
+      "amount": 10.99,
+      "category": "subscriptions",
+      "note": "Disney+"
+    },
+    {
+      "id": "smp-20261020-1",
+      "date": "2026-10-20",
+      "amount": 5.18,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20261020-2",
+      "date": "2026-10-20",
+      "amount": 26.55,
+      "category": "dining",
+      "note": "Burger place"
+    },
+    {
+      "id": "smp-20261021-1",
+      "date": "2026-10-21",
+      "amount": 69.26,
+      "category": "groceries",
+      "note": "Grocery run"
+    },
+    {
+      "id": "smp-20261021-2",
+      "date": "2026-10-21",
+      "amount": 3.61,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20261022-1",
+      "date": "2026-10-22",
+      "amount": 4.77,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20261024-1",
+      "date": "2026-10-24",
+      "amount": 60.06,
+      "category": "groceries",
+      "note": "Farmers market"
+    },
+    {
+      "id": "smp-20261025-1",
+      "date": "2026-10-25",
+      "amount": 7.65,
+      "category": "groceries",
+      "note": "Corner store"
+    },
+    {
+      "id": "smp-20261025-2",
+      "date": "2026-10-25",
+      "amount": 25.15,
+      "category": "dining",
+      "note": "Thai takeout"
+    },
+    {
+      "id": "smp-20261025-3",
+      "date": "2026-10-25",
+      "amount": 36.27,
+      "category": "entertainment",
+      "note": "Movie night"
+    },
+    {
+      "id": "smp-20261027-1",
+      "date": "2026-10-27",
+      "amount": 68.42,
+      "category": "shopping",
+      "note": "Gadget"
+    },
+    {
+      "id": "smp-20261028-1",
+      "date": "2026-10-28",
+      "amount": 57.45,
+      "category": "groceries",
+      "note": "Farmers market"
+    },
+    {
+      "id": "smp-20261028-2",
+      "date": "2026-10-28",
+      "amount": 5.37,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20261030-1",
+      "date": "2026-10-30",
+      "amount": 3.95,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20261031-1",
+      "date": "2026-10-31",
+      "amount": 65.66,
+      "category": "groceries",
+      "note": "Farmers market"
+    },
+    {
+      "id": "smp-20261031-2",
+      "date": "2026-10-31",
+      "amount": 33.09,
+      "category": "dining",
+      "note": "Burger place"
+    },
+    {
+      "id": "smp-20261031-3",
+      "date": "2026-10-31",
+      "amount": 14.5,
+      "category": "entertainment",
+      "note": "Bowling"
+    },
+    {
+      "id": "smp-20261101-1",
+      "date": "2026-11-01",
+      "amount": 1450,
+      "category": "housing",
+      "note": "Rent"
+    },
+    {
+      "id": "smp-20261102-1",
+      "date": "2026-11-02",
+      "amount": 43.29,
+      "category": "dining",
+      "note": "Burrito bowl"
+    },
+    {
+      "id": "smp-20261103-1",
+      "date": "2026-11-03",
+      "amount": 85,
+      "category": "transport",
+      "note": "Transit pass"
+    },
+    {
+      "id": "smp-20261103-2",
+      "date": "2026-11-03",
+      "amount": 4.7,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20261103-3",
+      "date": "2026-11-03",
+      "amount": 24.84,
+      "category": "dining",
+      "note": "Weekend brunch"
+    },
+    {
+      "id": "smp-20261104-1",
+      "date": "2026-11-04",
+      "amount": 54.38,
+      "category": "groceries",
+      "note": "Supermarket"
+    },
+    {
+      "id": "smp-20261104-2",
+      "date": "2026-11-04",
+      "amount": 4.14,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20261105-1",
+      "date": "2026-11-05",
+      "amount": 15.49,
+      "category": "subscriptions",
+      "note": "Netflix"
+    },
+    {
+      "id": "smp-20261105-2",
+      "date": "2026-11-05",
+      "amount": 11.99,
+      "category": "subscriptions",
+      "note": "Spotify"
+    },
+    {
+      "id": "smp-20261105-3",
+      "date": "2026-11-05",
+      "amount": 2.99,
+      "category": "subscriptions",
+      "note": "Cloud storage"
+    },
+    {
+      "id": "smp-20261105-4",
+      "date": "2026-11-05",
+      "amount": 39,
+      "category": "personal",
+      "note": "Gym membership"
+    },
+    {
+      "id": "smp-20261105-5",
+      "date": "2026-11-05",
+      "amount": 4.62,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20261106-1",
+      "date": "2026-11-06",
+      "amount": 8.33,
+      "category": "groceries",
+      "note": "Corner store"
+    },
+    {
+      "id": "smp-20261106-2",
+      "date": "2026-11-06",
+      "amount": 5.02,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20261106-3",
+      "date": "2026-11-06",
+      "amount": 16.89,
+      "category": "transport",
+      "note": "Rideshare"
+    },
+    {
+      "id": "smp-20261107-1",
+      "date": "2026-11-07",
+      "amount": 36.07,
+      "category": "groceries",
+      "note": "Grocery run"
+    },
+    {
+      "id": "smp-20261108-1",
+      "date": "2026-11-08",
+      "amount": 59.99,
+      "category": "utilities",
+      "note": "Internet"
+    },
+    {
+      "id": "smp-20261108-2",
+      "date": "2026-11-08",
+      "amount": 12.76,
+      "category": "groceries",
+      "note": "Corner store"
+    },
+    {
+      "id": "smp-20261108-3",
+      "date": "2026-11-08",
+      "amount": 45.67,
+      "category": "dining",
+      "note": "Weekend brunch"
+    },
+    {
+      "id": "smp-20261109-1",
+      "date": "2026-11-09",
+      "amount": 4.21,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20261110-1",
+      "date": "2026-11-10",
+      "amount": 4.09,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20261110-2",
+      "date": "2026-11-10",
+      "amount": 54.91,
+      "category": "shopping",
+      "note": "Home goods"
+    },
+    {
+      "id": "smp-20261111-1",
+      "date": "2026-11-11",
+      "amount": 63.5,
+      "category": "groceries",
+      "note": "Supermarket"
+    },
+    {
+      "id": "smp-20261111-2",
+      "date": "2026-11-11",
+      "amount": 4.25,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20261112-1",
+      "date": "2026-11-12",
+      "amount": 87.86,
+      "category": "utilities",
+      "note": "Electricity"
+    },
+    {
+      "id": "smp-20261112-2",
+      "date": "2026-11-12",
+      "amount": 4.39,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20261114-1",
+      "date": "2026-11-14",
+      "amount": 81.83,
+      "category": "groceries",
+      "note": "Farmers market"
+    },
+    {
+      "id": "smp-20261114-2",
+      "date": "2026-11-14",
+      "amount": 25.74,
+      "category": "entertainment",
+      "note": "Board game cafe"
+    },
+    {
+      "id": "smp-20261114-3",
+      "date": "2026-11-14",
+      "amount": 22.49,
+      "category": "shopping",
+      "note": "Gadget"
+    },
+    {
+      "id": "smp-20261114-4",
+      "date": "2026-11-14",
+      "amount": 189,
+      "category": "shopping",
+      "note": "Headphones"
+    },
+    {
+      "id": "smp-20261115-1",
+      "date": "2026-11-15",
+      "amount": 16.97,
+      "category": "entertainment",
+      "note": "Board game cafe"
+    },
+    {
+      "id": "smp-20261116-1",
+      "date": "2026-11-16",
+      "amount": 4.81,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20261117-1",
+      "date": "2026-11-17",
+      "amount": 35,
+      "category": "utilities",
+      "note": "Phone plan"
+    },
+    {
+      "id": "smp-20261117-2",
+      "date": "2026-11-17",
+      "amount": 3.71,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20261118-1",
+      "date": "2026-11-18",
+      "amount": 45.98,
+      "category": "groceries",
+      "note": "Farmers market"
+    },
+    {
+      "id": "smp-20261119-1",
+      "date": "2026-11-19",
+      "amount": 10.99,
+      "category": "subscriptions",
+      "note": "Disney+"
+    },
+    {
+      "id": "smp-20261119-2",
+      "date": "2026-11-19",
+      "amount": 4.15,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20261119-3",
+      "date": "2026-11-19",
+      "amount": 25.76,
+      "category": "dining",
+      "note": "Weekend brunch"
+    },
+    {
+      "id": "smp-20261120-1",
+      "date": "2026-11-20",
+      "amount": 4.09,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20261120-2",
+      "date": "2026-11-20",
+      "amount": 10.84,
+      "category": "transport",
+      "note": "Rideshare"
+    },
+    {
+      "id": "smp-20261121-1",
+      "date": "2026-11-21",
+      "amount": 49.53,
+      "category": "groceries",
+      "note": "Supermarket"
+    },
+    {
+      "id": "smp-20261122-1",
+      "date": "2026-11-22",
+      "amount": 8.69,
+      "category": "groceries",
+      "note": "Corner store"
+    },
+    {
+      "id": "smp-20261122-2",
+      "date": "2026-11-22",
+      "amount": 23.63,
+      "category": "transport",
+      "note": "Rideshare"
+    },
+    {
+      "id": "smp-20261122-3",
+      "date": "2026-11-22",
+      "amount": 45,
+      "category": "gifts",
+      "note": "Birthday gift"
+    },
+    {
+      "id": "smp-20261123-1",
+      "date": "2026-11-23",
+      "amount": 3.83,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20261124-1",
+      "date": "2026-11-24",
+      "amount": 3.62,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20261124-2",
+      "date": "2026-11-24",
+      "amount": 24.93,
+      "category": "health",
+      "note": "Pharmacy"
+    },
+    {
+      "id": "smp-20261125-1",
+      "date": "2026-11-25",
+      "amount": 56.27,
+      "category": "groceries",
+      "note": "Farmers market"
+    },
+    {
+      "id": "smp-20261127-1",
+      "date": "2026-11-27",
+      "amount": 4.85,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20261127-2",
+      "date": "2026-11-27",
+      "amount": 25.34,
+      "category": "shopping",
+      "note": "Online order"
+    },
+    {
+      "id": "smp-20261128-1",
+      "date": "2026-11-28",
+      "amount": 50.75,
+      "category": "groceries",
+      "note": "Farmers market"
+    },
+    {
+      "id": "smp-20261128-2",
+      "date": "2026-11-28",
+      "amount": 35.29,
+      "category": "dining",
+      "note": "Thai takeout"
+    },
+    {
+      "id": "smp-20261128-3",
+      "date": "2026-11-28",
+      "amount": 17.34,
+      "category": "entertainment",
+      "note": "Live music"
+    },
+    {
+      "id": "smp-20261129-1",
+      "date": "2026-11-29",
+      "amount": 33.89,
+      "category": "dining",
+      "note": "Thai takeout"
+    },
+    {
+      "id": "smp-20261129-2",
+      "date": "2026-11-29",
+      "amount": 16.6,
+      "category": "entertainment",
+      "note": "Bowling"
+    },
+    {
+      "id": "smp-20261201-1",
+      "date": "2026-12-01",
+      "amount": 1450,
+      "category": "housing",
+      "note": "Rent"
+    },
+    {
+      "id": "smp-20261202-1",
+      "date": "2026-12-02",
+      "amount": 64.16,
+      "category": "groceries",
+      "note": "Grocery run"
+    },
+    {
+      "id": "smp-20261202-2",
+      "date": "2026-12-02",
+      "amount": 3.95,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20261202-3",
+      "date": "2026-12-02",
+      "amount": 40.08,
+      "category": "dining",
+      "note": "Burrito bowl"
+    },
+    {
+      "id": "smp-20261203-1",
+      "date": "2026-12-03",
+      "amount": 85,
+      "category": "transport",
+      "note": "Transit pass"
+    },
+    {
+      "id": "smp-20261203-2",
+      "date": "2026-12-03",
+      "amount": 4.81,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20261204-1",
+      "date": "2026-12-04",
+      "amount": 3.84,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20261205-1",
+      "date": "2026-12-05",
+      "amount": 17.99,
+      "category": "subscriptions",
+      "note": "Netflix"
+    },
+    {
+      "id": "smp-20261205-2",
+      "date": "2026-12-05",
+      "amount": 11.99,
+      "category": "subscriptions",
+      "note": "Spotify"
+    },
+    {
+      "id": "smp-20261205-3",
+      "date": "2026-12-05",
+      "amount": 2.99,
+      "category": "subscriptions",
+      "note": "Cloud storage"
+    },
+    {
+      "id": "smp-20261205-4",
+      "date": "2026-12-05",
+      "amount": 39,
+      "category": "personal",
+      "note": "Gym membership"
+    },
+    {
+      "id": "smp-20261205-5",
+      "date": "2026-12-05",
+      "amount": 49.51,
+      "category": "groceries",
+      "note": "Farmers market"
+    },
+    {
+      "id": "smp-20261205-6",
+      "date": "2026-12-05",
+      "amount": 37.55,
+      "category": "entertainment",
+      "note": "Movie night"
+    },
+    {
+      "id": "smp-20261205-7",
+      "date": "2026-12-05",
+      "amount": 22.36,
+      "category": "transport",
+      "note": "Rideshare"
+    },
+    {
+      "id": "smp-20261206-1",
+      "date": "2026-12-06",
+      "amount": 25.08,
+      "category": "entertainment",
+      "note": "Museum entry"
+    },
+    {
+      "id": "smp-20261206-2",
+      "date": "2026-12-06",
+      "amount": 71.89,
+      "category": "shopping",
+      "note": "Gadget"
+    },
+    {
+      "id": "smp-20261208-1",
+      "date": "2026-12-08",
+      "amount": 59.99,
+      "category": "utilities",
+      "note": "Internet"
+    },
+    {
+      "id": "smp-20261209-1",
+      "date": "2026-12-09",
+      "amount": 81.38,
+      "category": "groceries",
+      "note": "Grocery run"
+    },
+    {
+      "id": "smp-20261209-2",
+      "date": "2026-12-09",
+      "amount": 3.63,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20261209-3",
+      "date": "2026-12-09",
+      "amount": 120,
+      "category": "health",
+      "note": "Dental check-up"
+    },
+    {
+      "id": "smp-20261210-1",
+      "date": "2026-12-10",
+      "amount": 5.23,
+      "category": "dining",
+      "note": "Coffee"
+    },
+    {
+      "id": "smp-20261212-1",
+      "date": "2026-12-12",
+      "amount": 61.43,
+      "category": "utilities",
+      "note": "Electricity"
+    },
+    {
+      "id": "smp-20261212-2",
+      "date": "2026-12-12",
+      "amount": 81.46,
+      "category": "groceries",
+      "note": "Farmers market"
+    },
+    {
+      "id": "smp-20261212-3",
+      "date": "2026-12-12",
+      "amount": 66.7,
+      "category": "shopping",
+      "note": "Books"
+    },
+    {
+      "id": "smp-20261213-1",
+      "date": "2026-12-13",
+      "amount": 57.65,
+      "category": "dining",
+      "note": "Sushi"
+    },
+    {
+      "id": "smp-20261214-1",
+      "date": "2026-12-14",
+      "amount": 38.17,
+      "category": "dining",
+      "note": "Burger place"
+    }
+  ]
+}

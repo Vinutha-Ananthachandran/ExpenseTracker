@@ -1,0 +1,28 @@
+{
+  "name": "expense-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PennyPal - a playful, privacy-first personal expense tracker for GitHub Pages, with weekly/monthly reports, savings insights and Copilot agents + skills.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "test": "node --test",
+    "expenses": "node scripts/expense-cli.mjs",
+    "summary": "node scripts/expense-cli.mjs summary",
+    "weekly": "node scripts/expense-cli.mjs weekly",
+    "monthly": "node scripts/expense-cli.mjs monthly",
+    "insights": "node scripts/expense-cli.mjs insights",
+    "reports": "node scripts/expense-cli.mjs reports --out reports",
+    "seed": "node scripts/expense-cli.mjs seed"
+  },
+  "keywords": [
+    "expense-tracker",
+    "personal-finance",
+    "github-pages",
+    "copilot"
+  ],
+  "license": "MIT"
+}

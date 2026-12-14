@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fff9f1">
+    <meta name="description" content="A playful, private personal expense tracker with spending insights and reports.">
+    <title>PennyPal — your money, made friendlier</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='88'%3E%F0%9F%90%B7%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="./css/styles.css">
+    <script defer src="./js/vendor/chart.umd.js"></script>
+    <script type="module" src="./js/app.js"></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="#/" aria-label="PennyPal home"><span class="brand-mark">🐷</span><span>PennyPal<small>little steps, big savings</small></span></a>
+        <nav class="primary-nav" aria-label="Main navigation">
+          <a href="#/" data-route="dashboard"><span>✦</span> Overview</a>
+          <a href="#/expenses" data-route="expenses"><span>🧾</span> Expenses</a>
+          <a href="#/reports" data-route="reports"><span>📊</span> Reports</a>
+          <a href="#/insights" data-route="insights"><span>💡</span> Smart insights</a>
+          <a href="#/budgets" data-route="budgets"><span>🎯</span> Budgets</a>
+          <a href="#/settings" data-route="settings"><span>⚙</span> Settings</a>
+        </nav>
+        <div class="sidebar-note">
+          <span class="note-emoji">🌱</span>
+          <strong>Small choices add up.</strong>
+          <p>Your numbers stay in this browser. You’re the only one who can see them.</p>
+        </div>
+        <div class="sidebar-footer">Made for your real life, not a perfect spreadsheet.</div>
+      </aside>
+      <main class="main-area">
+        <header class="topbar">
+          <div class="mobile-brand"><span>🐷</span> PennyPal</div>
+          <div class="topbar-date" id="today-label"></div>
+          <button class="button button-primary" id="quick-add" type="button"><span>＋</span> Add expense</button>
+        </header>
+        <div id="storage-warning" class="notice notice-warning" role="status" hidden></div>
+        <section id="view" class="view" aria-live="polite"></section>
+      </main>
+    </div>
+    <nav class="mobile-nav" aria-label="Main navigation">
+      <a href="#/" data-route="dashboard"><span>✦</span><small>Home</small></a>
+      <a href="#/expenses" data-route="expenses"><span>🧾</span><small>Expenses</small></a>
+      <a href="#/reports" data-route="reports"><span>📊</span><small>Reports</small></a>
+      <a href="#/insights" data-route="insights"><span>💡</span><small>Insights</small></a>
+      <a href="#/settings" data-route="settings"><span>⚙</span><small>Settings</small></a>
+    </nav>
+    <dialog id="expense-dialog" class="expense-dialog">
+      <form id="expense-form" method="dialog">
+        <div class="dialog-heading">
+          <div><p class="eyebrow">KEEP YOUR MOMENTUM</p><h2 id="expense-form-title">Add an expense</h2></div>
+          <button class="icon-button" type="button" id="close-dialog" aria-label="Close">✕</button>
+        </div>
+        <input type="hidden" name="id">
+        <label>Date<input name="date" type="date" required></label>
+        <label>Amount<input name="amount" type="number" min="0.01" max="1000000000" step="0.01" placeholder="0.00" required></label>
+        <label>Category<select name="category" required></select></label>
+        <label>What was it for?<input name="note" type="text" maxlength="200" placeholder="Coffee with a friend"></label>
+        <p id="form-error" class="form-error" role="alert"></p>
+        <div class="dialog-actions"><button class="button button-quiet" type="button" id="cancel-dialog">Cancel</button><button class="button button-primary" type="submit">Save expense</button></div>
+      </form>
+    </dialog>
+    <input id="import-file" type="file" accept=".json,.csv,application/json,text/csv" hidden>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
