@@ -1,0 +1,2 @@
+# ExpenseTracker
+Finacial planning app
